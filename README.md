@@ -1,16 +1,36 @@
-## Hi there 👋
+Computer Science Student | Aspiring Gameplay Programmer
 
-<!--
-**Kidami13/Kidami13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently pursuing a BSc in Computer Science at Lancaster University Leipzig, developing a strong foundation in programming, mathematics, and computer systems.
 
-Here are some ideas to get you started:
+My long-term goal is to pursue a career in gameplay programming, combining software engineering with an interest in interactive systems and game development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Education
+
+BSc Computer Science
+Lancaster University Leipzig
+
+Technical Background
+
+Programming: C, Python
+
+Computer Science: Algorithms, problem-solving, mathematical foundations
+
+Digital Systems: Boolean algebra, digital logic, computer architecture
+
+3D Modelling: Digital asset creation and 3D workflows
+
+Areas of Interest
+
+Gameplay Programming
+
+C++ and Unreal Engine
+
+Game Systems and Mechanics
+
+Software Engineering
+
+3D Modelling and Game Asset Creation
+
+Current Focus
+
+Strengthening my programming fundamentals, developing practical projects, and expanding my knowledge of software development and game technology.
